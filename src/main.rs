@@ -13,7 +13,7 @@ const PASSWORD: &str = env!("PASSWORD");
 const PLC_IP: &str = "192.168.0.2";
 const DB_NUMBER: u16 = 1;       // Siemens LOGO! VM memory maps to DB1
 const DI_START_ADDR: u16 = 1246; // VB1246: 1246.0 = Button ON, 1246.1 = Button OFF
-const AI_AM1_ADDR: u16 = 1118;   // VW1118: AM1 (Analog Flag 1, 15-bit WORD)
+const AI_AM1_ADDR: u16 = 1118;   // VW1118: AM1 (Analog Flag 1, WORD)
 
 const BIT_BTN_ON: u8 = 1 << 0;  // V1246.0 (0b0000_0001)
 const BIT_BTN_OFF: u8 = 1 << 1; // V1246.1 (0b0000_0010)
