@@ -67,7 +67,7 @@ Connect your ESP32-S3 via USB and run Cargo inside a temporary Python 3.12 envir
 
 ```bash
 source $HOME/export-esp.sh
-SSID="YourRouterSSID" PASSWORD="YourRouterPassword" uv run --python 3.12 cargo run --release
+PATH="<PATH_TO_PYTHON_3_12>/libexec/bin:$PATH" SSID="YourRouterSSID" PASSWORD="YourRouterPassword" cargo run --release
 ```
 
 > **Note:** The initial build takes a few minutes while `esp-idf-sys` downloads and compiles the ESP-IDF C framework into `.embuild/`. Subsequent builds only recompile your Rust code and finish in seconds.
