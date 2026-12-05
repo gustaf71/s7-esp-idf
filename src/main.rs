@@ -121,7 +121,7 @@ fn main() -> anyhow::Result<()> {
         }
 
         // ====================================================================
-        // 2. SCHEDULED PLC SYNC (1.5s in Debug mode, 100ms in Real mode)
+        // 2. SCHEDULED PLC SYNC for Debug mode and Real mode)
         // ====================================================================
         if last_plc_sync.elapsed() >= plc_interval {
             last_plc_sync += plc_interval;
