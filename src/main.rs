@@ -88,7 +88,7 @@ fn main() -> anyhow::Result<()> {
             &[di_byte],
         ) {
             Ok(_) => println!(
-                "Wrote VB{}: {:08b} ({:.3} ms)",
+                "Wrote VB{}: {:#04X} ({:.3} ms)",
                 DI_START_ADDR, di_byte, client.last_time
             ),
             Err(e) => eprintln!("Failed to write VB{}: {:?}", DI_START_ADDR, e),
